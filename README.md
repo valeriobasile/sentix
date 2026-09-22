@@ -72,9 +72,6 @@ Geometrically, a synset can be represented as a point in the cartesian
 space, where its *x* coordinate is the positive score and
 the *y* coordinate is the negative score.
 
-Since *x + y ≤ 1*, the *sentiment plane* is restricted to a triangle,
-where:
-
 <img src="https://valeriobasile.github.io/twita/img/sentspace.png"
 style="width:50.0%" data-fig-align="center"
 alt="Sentiment plane (Basile &amp; Nissim, s.d.)" />  
@@ -139,10 +136,10 @@ The following table summarizes the polypathy index classification:
 
 | *polypathy index* | range   | ambivalent |      N |
 |------------------:|:--------|:-----------|-------:|
-|                 0 |         |            | 65.204 |
+|                 0 |         |            | 62.645 |
 |                 1 | \< 0.27 | FALSE      |    617 |
 |                 2 | \> 0.27 | FALSE      |  2.581 |
-|                 3 | \> 0.27 | TRUE       |  2.348 |
+|                 3 | \> 0.27 | TRUE       |  2.347 |
 
 ## Data Structure and Format
 
