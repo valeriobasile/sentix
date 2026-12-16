@@ -85,19 +85,14 @@ where:
   $r = \sqrt{p^2 + n^2}$.
 
 - ***Polarity***, the direction of the sentiment (from -1 for negative
-  to +1 for positive), can be computed in two steps:
-
-  - First, as the angle $\theta$ that the vector from the origin to
-    $(p, n)$ forms with the positive x-axis, which ranges from 0° to
-    90°. $\theta = tan^{-1}(\frac{n}{p}) \cdot \frac{180}{\pi}$
-
-  - Then by mapping this angle to -1/+1 (180°).
-    $1 - (\frac{4 \cdot \theta}{180})$,
+  to +1 for positive), can be computed from the angle that the
+  vector $r$ forms with the positive x-axis: $\theta = arctan^{-1}(\frac{n}{p}) \cdot \frac{180}{\pi}$.
+  $\theta$, which ranges from 0° to 90° is then rescaled to the range $[-1,+1]$: $1 - (\frac{4 \cdot \theta}{180})$.
 
 The final score is then computed as *intensity* $\cdot$ *polarity*.
 
 If the same term occurs in multiple synsets, thus having different
-sentiment scores, the final score for the lemma is computed as a
+sentiment scores, its final score is computed as a
 weighted average of the scores across its synsets, where the weights are
 derived from sense frequencies in the SemCor corpus (Langone et al.,
 2004; see Vassallo et al., 2020).
