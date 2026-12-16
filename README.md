@@ -114,17 +114,14 @@ with multiple entries. It also considers whether the scores are
 “ambivalent” (i.e., the lemma’s entries include both positive and
 negative sentiment scores).
 
-The index has four levels:”
+The index has four levels:
 
-0: The lemma has no duplicate entries in the lexicon.
-
-1 (Low Variation): The difference between the max and min scores is
+- Level "0": The lemma has no duplicate entries in the lexicon.
+- Level "1" (Low Variation): The difference between the max and min scores is
 below the mean threshold (\< 0.2717139).
-
-2 (High Variation, No Ambivalence): The difference is above the mean,
+- Level "2" (High Variation, No Ambivalence): The difference is above the mean,
 but all entries share the same polarity (ambivalence = FALSE).
-
-3 (High Variation, Ambivalent): The difference is above the mean, and
+- Level "3" (High Variation, Ambivalent): The difference is above the mean, and
 the entries have mixed polarities (ambivalence = TRUE).
 
 The following table summarizes the polypathy index classification:
