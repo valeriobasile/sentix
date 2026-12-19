@@ -107,9 +107,10 @@ The column `polypathy_index` provides a qualitative classification
 (stored as text) for lemmas based on the variation and ambivalence of
 scores across their multiple entries.
 
-The classification is based on the difference between the maximum and
-minimum scores (the range). This range is compared against the mean of
-this distribution of ranges (0.2717139), calculated across all lemmas
+The classification is based on the range of absolute score values, 
+$\Delta(l) = \max_k(|score_k|) - \min_k(|score_k|)$,
+compared against the mean range ($\bar{\Delta} \approx 0.2717$), 
+calculated across all lemmas
 with multiple entries. It also considers whether the scores are
 “ambivalent” (i.e., the lemma’s entries include both positive and
 negative sentiment scores).
